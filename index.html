@@ -1,104 +1,103 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Iglesia Bautista Dios es Amor</title>
-
-  <!-- Fuente legible y sobria -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
-    rel="stylesheet">
-
+  <title>Iglesia Bautista “Dios es Amor” | Piura</title>
+  <meta name="description" content="Iglesia Bautista “Dios es Amor” en Callao 330, Piura. Mensajes y enseñanzas de la Palabra de Dios y cómo llegar.">
+  <meta name="theme-color" content="#c0b6b8">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Iglesia Bautista “Dios es Amor”">
+  <meta property="og:description" content="Una iglesia que honra al único Dios. Callao 330, Piura.">
+  <link rel="icon" href="imagenes/icono.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/alegreya-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
-
 <body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
 
-  <!-- HERO: imagen + nombre -->
-  <header class="hero">
-    <div class="overlay">
-      <h1>Iglesia Bautista “Dios es Amor”</h1>
-      <p>Una iglesia que honra al único Dios</p>
+  <!-- PORTADA: las dos franjas de la fachada enmarcan el nombre -->
+  <header class="portada">
+    <nav class="menu" aria-label="Principal">
+      <a href="#bienvenida">Bienvenida</a>
+      <a href="#mensajes">Mensajes</a>
+      <a href="#ubicacion">Cómo llegar</a>
+    </nav>
+    <div class="fachada">
+      <h1>
+        <span class="tipo">Iglesia Bautista</span>
+        <span class="nombre">Dios es Amor</span>
+      </h1>
+      <div class="entrada">
+        <p class="lema">Una iglesia que honra al único Dios</p>
+        <p>Callao 330, Piura</p>
+        <a class="boton" href="#ubicacion">Cómo llegar</a>
+      </div>
+      <picture>
+        <source media="(max-width: 859px)" srcset="imagenes/fachada-movil.jpg" width="1040" height="750">
+        <img src="imagenes/fachada.jpg" width="1280" height="1170" alt="Fachada de la iglesia: muro gris con dos franjas guinda, escalera y puerta de madera">
+      </picture>
     </div>
   </header>
 
-  <!-- BIENVENIDA -->
-  <section class="contenedor">
-    <h2>Bienvenidos</h2>
-    <p>
-      Somos una iglesia que honra al único Dios.
-      Estamos para amarlo, honrarlo, servirle y extender su Reino,
-      viviendo una fe activa y comprometida con nuestra comunidad.
-    </p>
-  </section>
+  <main id="contenido">
+    <!-- BIENVENIDA -->
+    <section class="bienvenida" id="bienvenida">
+      <div class="ancho">
+        <h2>Bienvenidos</h2>
+        <p class="mision">Estamos para amar a Dios, honrarlo, servirle y extender su Reino, viviendo una fe activa y comprometida con nuestra comunidad.</p>
+        <blockquote>
+          <p>Todo lo puedo en Cristo que me fortalece.</p>
+          <cite>Filipenses 4:13, Reina-Valera 1960</cite>
+        </blockquote>
+      </div>
+    </section>
 
-<!-- UBICACIÓN -->
-<section class="contenedor">
-  <h2>Ubicación</h2>
-  <p>📍 Callao 330 – 20003</p>
+    <!-- HORARIOS: complete los datos y quite las marcas de comentario para mostrarlos
+    <section class="horarios" id="horarios">
+      <div class="ancho">
+        <h2>Horarios</h2>
+        <dl>
+          <div><dt>DÍA</dt><dd>HORA y nombre de la reunión</dd></div>
+          <div><dt>DÍA</dt><dd>HORA y nombre de la reunión</dd></div>
+        </dl>
+      </div>
+    </section>
+    -->
 
-  <div class="mapa">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d312.88504624676904!2d-80.62208504970265!3d-5.200847840889458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904a119598c6ce7b%3A0x30c2614b30e96a3d!2sIglesia%20Bautista%20%22Dios%20es%20Amor%22!5e0!3m2!1sen!2spe!4v1766608410351!5m2!1sen!2spe"
-      loading="lazy"
-      allowfullscreen
-      referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-  </div>
-</section>
+    <!-- MENSAJES: para cambiar un video, reemplace el código después de /embed/ -->
+    <section class="mensajes" id="mensajes">
+      <div class="ancho">
+        <h2>Mensajes y enseñanzas</h2>
+        <p>Compartimos la Palabra de Dios para edificar tu fe.</p>
+        <div class="videos">
+          <iframe src="https://www.youtube.com/embed/lIp5xiwoHNU" title="Primer mensaje en video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/7yeHWy8e9PI" title="Segundo mensaje en video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <a class="boton claro" href="https://www.youtube.com/@pastorleonelarroyo7887" target="_blank" rel="noopener">Ver más mensajes en YouTube</a>
+      </div>
+    </section>
 
+    <!-- UBICACIÓN -->
+    <section class="ubicacion" id="ubicacion">
+      <div class="ancho">
+        <div>
+          <h2>Cómo llegar</h2>
+          <address>Callao 330<br>Piura 20003, Perú</address>
+          <p>Busca el edificio gris con dos franjas guinda.</p>
+          <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia+Bautista+Dios+es+Amor+Callao+330+Piura" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div>
+        <iframe class="mapa" title="Mapa de la Iglesia Bautista Dios es Amor" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d312.88504624676904!2d-80.62208504970265!3d-5.200847840889458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904a119598c6ce7b%3A0x30c2614b30e96a3d!2sIglesia%20Bautista%20%22Dios%20es%20Amor%22!5e0!3m2!1ses!2spe!4v1766608410351!5m2!1ses!2spe" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
 
-  
-<!-- SECCIÓN YOUTUBE -->
-<section class="contenedor youtube">
-  <h2>Mensajes y enseñanzas</h2>
-
-  <p>
-    Compartimos la Palabra de Dios para edificar tu fe.
-    Puedes ver más mensajes en nuestro canal de YouTube.
-  </p>
-
-  <!-- BOTÓN PRINCIPAL -->
-  <a
-    href="https://www.youtube.com/@pastorleonelarroyo7887"
-    target="_blank"
-    rel="noopener"
-    class="boton-youtube"
-  >
-    Ver canal en YouTube
-  </a>
-
-  <!-- VIDEOS SECUNDARIOS (OPCIONAL) -->
-  <div class="videos-secundarios">
-    <iframe
-      src="https://www.youtube.com/embed/lIp5xiwoHNU"
-      title="Mensaje adicional"
-      loading="lazy"
-      allowfullscreen>
-    </iframe>
-
-    <iframe
-      src="https://www.youtube.com/embed/7yeHWy8e9PI"
-      title="Mensaje adicional"
-      loading="lazy"
-      allowfullscreen>
-    </iframe>
-  </div>
-</section>
-
-
-
-  
-  <!-- FOOTER -->
-  <footer class="footer">
-    <p>
-      © 2025 Iglesia Bautista “Dios es Amor”<br>
-      Callao 330 – 20003
-    </p>
+  <footer>
+    <div class="ancho">
+      <p>Iglesia Bautista “Dios es Amor”</p>
+      <p>Callao 330, Piura</p>
+    </div>
   </footer>
-
 </body>
 </html>
